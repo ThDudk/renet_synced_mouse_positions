@@ -9,9 +9,9 @@ This was made as a first step in learning bevy renet, I recommend looking at [Th
 Clone the repo, then type the following commands into the project terminals:
 
 ```bash
-// local 1
+# local 1
 cargo run server
 
-// local 2+
+# local 2+
 cargo run client
 ```
