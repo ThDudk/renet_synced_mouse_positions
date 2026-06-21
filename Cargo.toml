@@ -1,0 +1,16 @@
+[package]
+name = "renet_synced_mouse_positions"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[dependencies]
+bevy = { version = "0.18.1", features = ["debug"] }
+bevy_renet = "4.0.1"
+serde = { version = "1.0.228", features = ["derive"] }
+bincode = "1.3"
